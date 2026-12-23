@@ -26,3 +26,9 @@ XPath axes define the relationship between the current node and other nodes in t
 3. `ancestor`: Selects all ancestor nodes (parent, grandparent, etc.) of
     the current node. For example: `//span/ancestor::div` will select all div elements that are ancestors of a span element.
 4. `descendant`: Selects all descendant nodes (children, grandchildren, etc.) of the current node. For example: `//div/descendant::p` will select all paragraph elements that are descendants of a div element.
+
+Handle radio button and checkbox in selenium:
+In java script we are having three pop-up message
+Alert
+Confirmation
+Prompts
