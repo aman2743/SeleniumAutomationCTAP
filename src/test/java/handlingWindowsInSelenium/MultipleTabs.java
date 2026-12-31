@@ -41,14 +41,14 @@ public class MultipleTabs {
         driver.switchTo().window(basicControlWindowId);
         System.out.println(driver.getCurrentUrl());
         System.out.println(driver.getTitle());
-        Thread.sleep(2000);
+        Thread.sleep(2000);//Static wait
         driver.close();
 
         //  Need to work on alerts Demo window
         driver.switchTo().window(alertsDemoWindowID);
         System.out.println(driver.getCurrentUrl());
         System.out.println(driver.getTitle());
-        Thread.sleep(2000);
+        Thread.sleep(2000);//an example of wait
         driver.close();
 
        //  Working on Parent window
